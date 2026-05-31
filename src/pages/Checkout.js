@@ -4,7 +4,7 @@ import { useCart } from "../context/CartContext";
 import "../styles/Checkout.css";
 
 function Checkout() {
-  const { items, total, clearCart } = useCart();
+ const { total, clearCart } = useCart();
 
   const [name, setName] = useState("");
   const [address, setAddress] = useState("");
