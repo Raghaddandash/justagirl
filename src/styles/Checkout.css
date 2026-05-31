@@ -1,0 +1,91 @@
+.checkout-page {
+  text-align: center;
+  padding: 55px 20px;
+  min-height: 55vh;
+}
+
+.checkout-page h1 {
+  font-size: 42px;
+}
+
+.checkout-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  margin-top: 35px;
+}
+
+.checkout-form input,
+.checkout-form select {
+  width: 320px;
+  max-width: 90%;
+  padding: 14px 18px;
+  border: 1px solid #ffd0e6;
+  border-radius: 14px;
+  font-family: inherit;
+  font-size: 15px;
+  outline: none;
+  background: white;
+  transition: border 0.2s;
+}
+
+.checkout-form input:focus,
+.checkout-form select:focus {
+  border-color: #fb5fab;
+}
+
+.order-btn {
+  width: 320px;
+  max-width: 90%;
+  background: #fb5fab;
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 15px;
+  box-shadow: 0 6px 18px rgba(251, 95, 171, 0.3);
+  transition: background 0.2s, transform 0.2s;
+}
+
+.order-btn:hover {
+  background: #e14a93;
+  transform: translateY(-2px);
+}
+
+.thankyou {
+  margin-top: 40px;
+}
+
+.thankyou-icon {
+  font-size: 60px;
+}
+
+.thankyou h1 {
+  font-size: 38px;
+  margin-top: 10px;
+}
+
+.thankyou p {
+  color: #6b5560;
+  margin: 14px auto 24px;
+  max-width: 420px;
+}
+
+.thankyou .btn-pink {
+  display: inline-block;
+  background: #fb5fab;
+  color: white;
+  padding: 13px 28px;
+  border-radius: 30px;
+  font-weight: 500;
+  box-shadow: 0 6px 18px rgba(251, 95, 171, 0.3);
+  transition: background 0.2s, transform 0.2s;
+}
+
+.thankyou .btn-pink:hover {
+  background: #e14a93;
+  transform: translateY(-2px);
+}

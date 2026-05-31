@@ -1,0 +1,274 @@
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 60px 30px;
+  flex-wrap: wrap;
+}
+
+.hero-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.badge {
+  display: inline-block;
+  background: #ffd6ea;
+  color: #e14a93;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  padding: 6px 16px;
+  border-radius: 30px;
+}
+
+.hero-text h1 {
+  font-size: 52px;
+  line-height: 1.1;
+  margin: 20px 0;
+  color: #3a2a31;
+}
+
+.hero-text h1 .italic {
+  font-style: italic;
+  color: #fb5fab;
+}
+
+.hero-text p {
+  color: #6b5560;
+  font-size: 17px;
+  max-width: 420px;
+  margin-bottom: 28px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.btn-pink {
+  background: #fb5fab;
+  color: white;
+  padding: 13px 28px;
+  border-radius: 30px;
+  font-weight: 500;
+  box-shadow: 0 6px 18px rgba(251, 95, 171, 0.3);
+  transition: background 0.2s, transform 0.2s;
+}
+
+.btn-pink:hover {
+  background: #e14a93;
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  border: 1.5px solid #fb5fab;
+  color: #fb5fab;
+  padding: 13px 28px;
+  border-radius: 30px;
+  font-weight: 500;
+  transition: background 0.2s, color 0.2s;
+}
+
+.btn-outline:hover {
+  background: #fb5fab;
+  color: white;
+}
+
+.hero-image {
+  position: relative;
+  flex: 1;
+  min-width: 280px;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-image img {
+  width: 100%;
+  max-width: 420px;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 30px;
+  box-shadow: 0 20px 50px rgba(251, 95, 171, 0.3);
+  position: relative;
+  z-index: 2;
+}
+
+.blob {
+  position: absolute;
+  top: -25px;
+  left: -25px;
+  width: 180px;
+  height: 180px;
+  background: #ffc4e1;
+  border-radius: 50%;
+  filter: blur(45px);
+  z-index: 1;
+}
+
+.collection {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.collection .subtitle {
+  color: #fb5fab;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.collection h1 {
+  font-size: 38px;
+  margin-top: 6px;
+}
+
+.products {
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+  flex-wrap: wrap;
+  margin-top: 35px;
+  padding: 0 20px;
+}
+
+.card {
+  background: white;
+  padding: 18px;
+  width: 230px;
+  text-align: center;
+  border-radius: 24px;
+  border: 1px solid #ffe0ef;
+  box-shadow: 0 8px 24px rgba(251, 95, 171, 0.1);
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 16px 38px rgba(251, 95, 171, 0.22);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+  border-radius: 16px;
+  background: #fff5f9;
+  padding: 12px;
+}
+.card p {
+  margin-top: 12px;
+  font-weight: 500;
+}
+
+.price {
+  color: #fb5fab;
+  font-weight: 600;
+  font-size: 18px;
+}
+
+.cart-btn-link {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 10px 22px;
+  background: #fb5fab;
+  color: white;
+  border-radius: 30px;
+  font-size: 14px;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background 0.2s;
+}
+
+.cart-btn-link:hover {
+  background: #e14a93;
+}
+
+.cart-btn-link.added {
+  background: #4caf50;
+}
+
+.cart-btn-link.added:hover {
+  background: #429a46;
+}
+
+.review-section {
+  margin-top: 90px;
+  padding: 60px 20px;
+  background: #fff0f7;
+}
+
+.review-section h1 {
+  text-align: center;
+  font-size: 34px;
+  margin-bottom: 35px;
+}
+
+.review-boxes {
+  display: flex;
+  justify-content: center;
+  gap: 26px;
+  flex-wrap: wrap;
+}
+
+.review-card {
+  background: white;
+  padding: 28px;
+  width: 260px;
+  border-radius: 22px;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(251, 95, 171, 0.1);
+}
+
+.review-card .stars {
+  color: #fb5fab;
+  margin-bottom: 10px;
+  letter-spacing: 2px;
+}
+
+.review-card p {
+  color: #6b5560;
+  font-style: italic;
+}
+
+.review-card h4 {
+  margin-top: 14px;
+  font-size: 16px;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 35px 20px;
+    text-align: center;
+  }
+
+  .hero-text h1 {
+    font-size: 38px;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .hero-text p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .card {
+    width: 85%;
+    max-width: 300px;
+  }
+
+  .review-boxes {
+    flex-direction: column;
+    align-items: center;
+  }
+}

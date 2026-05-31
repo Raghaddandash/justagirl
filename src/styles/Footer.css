@@ -1,0 +1,13 @@
+.footer {
+  background: white;
+  text-align: center;
+  padding: 18px;
+  margin-top: auto;
+  border-top: 2px solid #fb5fab;
+}
+
+.footer p {
+  color: #fb5fab;
+  margin: 0;
+  font-size: 14px;
+}
